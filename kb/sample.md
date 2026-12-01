@@ -16,10 +16,14 @@ Linux/UNIX
 More information can be found in the documentation:   
 Welcome > Product Overview  
 
-The Enterprise Developer / Visual COBOL Documentation and Resources are available here:  
-https://docs.rocketsoftware.com/bundle?labelkey=prod_enterprise_developer  
-https://docs.rocketsoftware.com/bundle?labelkey=prod_enterprise_developer&name_filter.value=Release+Notes  
-https://docs.rocketsoftware.com/bundle?labelkey=prod_visual_cobol  
-https://docs.rocketsoftware.com/bundle?labelkey=prod_visual_cobol&name_filter.value=Release+Notes  
-https://docs.rocketsoftware.com/bundle?labelkey=prod_cobol_server  
-https://docs.rocketsoftware.com/bundle?labelkey=prod_cobol_server&name_filter.value=Release+Notes  
+The Enterprise Developer Documentation and Resources are available here:  
+https://docs.rocketsoftware.com/r/product-families/enterprise-suite/enterprise-developer  
+https://docs.rocketsoftware.com/search?query=%22Release+Notes%22&value-filters=prod~Enterprise+Developer&sort=last_publication  
+https://docs.rocketsoftware.com/search?query=%22Messages+Reference%22&value-filters=prod~Enterprise+Developer&sort=last_publication  
+https://docs.rocketsoftware.com/search?query=%22Enterprise+Extension%22&value-filters=prod~Enterprise+Developer&sort=relevance  
+
+The Visual COBOL Documentation and Resources are available here:  
+https://docs.rocketsoftware.com/r/product-families/cobol/visual-cobol  
+https://docs.rocketsoftware.com/search?query=%22Release+Notes%22&value-filters=prod~Visual+COBOL&sort=last_publication  
+https://docs.rocketsoftware.com/search?query=%22Messages+Reference%22&value-filters=prod~Visual+COBOL&sort=last_publication  
+https://docs.rocketsoftware.com/search?query=%22COBOL+Extension%22&value-filters=prod~Visual+COBOL&sort=relevance  
