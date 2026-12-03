@@ -1,6 +1,6 @@
 @ECHO OFF
 SET "MYDIR=%CD%"
-FOR %%V IN ("Rocket Software" "Micro Focus") DO FOR %%P IN ("Enterprise Developer" "Enterprise Server" "Visual COBOL" "COBOL Server") DO CALL :setup "%%~V" "%%~P" "%~1"
+FOR %%V IN ("Rocket Software" "Micro Focus") DO FOR %%P IN ("Enterprise Developer" "Enterprise Server" "Visual COBOL" "COBOL Server") DO CALL :SETUP "%%~V" "%%~P" "%~1"
 GOTO :END
 
 :SETUP

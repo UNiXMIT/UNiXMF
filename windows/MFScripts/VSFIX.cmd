@@ -1,5 +1,24 @@
 @ECHO OFF
 SETLOCAL ENABLEDELAYEDEXPANSION
+SET "MYDIR=%CD%"
+
+FOR %%V IN ("Rocket Software" "Micro Focus") DO FOR %%P IN ("Enterprise Developer" "Enterprise Server" "Visual COBOL" "COBOL Server") DO CALL :SETUP "%%~V" "%%~P" "%~1"
+GOTO :END
+
+:SETUP
+IF NOT EXIST "C:\Program Files (x86)\%~1\%~2\" GOTO :END
+SET "COBDIR=C:\Program Files (x86)\%~1\%~2"
+
+SET "MFVSIX="
+FOR /F "delims=" %%F IN ('dir /s /b "%COBDIR%\MFVSIXInstall.exe" 2^>nul') DO SET "MFVSIX=%%F"
+
+IF NOT DEFINED MFVSIX (
+    ECHO MFVSIXInstall.exe not found in "%COBDIR%"
+    GOTO :END
+)
+
+"%MFVSIX%" -q
+GOTO :END
 
 :: Workaround for defect VCVS-1121
 
@@ -64,3 +83,6 @@ IF ERRORLEVEL 1 (
 )
 ECHO %VSName% configuration update completed successfully.
 ENDLOCAL
+
+:END
+CD /D "%MYDIR%"
