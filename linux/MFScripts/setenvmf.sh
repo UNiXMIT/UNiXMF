@@ -31,6 +31,7 @@ export MFCOBOL="${MFDIR}/${MF%/}"
 cd "$CURRENT_DIR" || exit 1
 set --
 . "$MFCOBOL/bin/cobsetenv"
+export PATH="$MFCOBOL/src/enterpriseserver/xa:$PATH"
 
 ENVFILE=/tmp/.mf.env
 

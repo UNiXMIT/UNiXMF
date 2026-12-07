@@ -3,11 +3,20 @@
 ## RM switch module COBOL source files
 #### Windows
 ```
-%ProgramFiles(x86)%\Rocket Software\Enterprise Developer\src\enterpriseserver\xa
+%COBDIR%\src\enterpriseserver\xa
 ```
 #### UNIX
 ```
 $COBDIR/src/enterpriseserver/xa
+```
+### Grant All Permissions
+#### Windows
+```
+icacls "%COBDIR%\src\enterpriseserver\xa" /grant Everyone:(OI)(CI)F /T
+```
+#### UNIX
+```
+sudo chmod -R a+rwX $COBDIR/src/enterpriseserver/xa
 ```
 
 ## MSSQL
@@ -65,6 +74,8 @@ ESDB2XA.DLL | ESDB2XA.so | ESDB2XA64.so [Dynamic]
 ```
 DB=support,UID=support,PWD=strongPassword123,AXLIB=[CASAXLIB.dll | casaxlib.so | casaxlib64.so]
 ```
+[Catalog remote database on client](https://unixmit.github.io/UNiXPod/db2.html#catalog-remote-database-on-client)  
+
 
 ## Generic One-Phase Commit (1PC) for ODBC
 #### Module

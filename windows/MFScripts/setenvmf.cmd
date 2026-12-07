@@ -7,6 +7,7 @@ GOTO :END
 IF NOT EXIST "C:\Program Files (x86)\%~1\%~2\" GOTO :END
 SET "COBDIR=C:\Program Files (x86)\%~1\%~2"
 SET "MFTRACE_ANNOTATIONS=%COBDIR%\etc\mftrace\annotations"
+SET "PATH=%COBDIR%\src\enterpriseserver\xa;%PATH%"
 IF "%~3"=="64" GOTO :SETUP64
 CALL "%COBDIR%\createenv.bat"
 :: SET "PATH=%COBDIR%\bin;%COBDIR%\binn;%PATH%"
