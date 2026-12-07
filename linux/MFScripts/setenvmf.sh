@@ -44,6 +44,7 @@ fi
 cat > "$ENVFILE" <<EOF
 export MFCOBOL="$MFCOBOL"
 export COBMODE="$COBMODE"
+export PATH="$MFCOBOL/src/enterpriseserver/xa:$PATH"
 export TERM="$TERM"
 EOF
 
