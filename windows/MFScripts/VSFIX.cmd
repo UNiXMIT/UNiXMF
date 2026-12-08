@@ -17,7 +17,7 @@ IF NOT DEFINED MFVSIX (
     GOTO :END
 )
 
-"%MFVSIX%" -q
+"%MFVSIX%"
 GOTO :END
 
 :: Workaround for defect VCVS-1121
