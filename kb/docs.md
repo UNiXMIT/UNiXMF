@@ -7,14 +7,14 @@ Linux/UNIX
 
 ## Solution
 Enterprise Developer Documentation and Release Notes:  
-[Documentation](https://docs.rocketsoftware.com/r/product-families/enterprise-suite/enterprise-developer)  
-[Release Notes](https://docs.rocketsoftware.com/search?value-filters=prod~Enterprise+Developer*ft%253AisPublication~true*ft%253AisArticle~false&sort=last_publication&query=Release+Notes)  
-[Messages Reference Guide](https://docs.rocketsoftware.com/search?value-filters=prod~Enterprise+Developer*ft%253AisPublication~true*ft%253AisArticle~false&sort=last_publication&query=Messages+Reference)  
+- [Documentation](https://docs.rocketsoftware.com/r/product-families/enterprise-suite/enterprise-developer)  
+- [Release Notes](https://docs.rocketsoftware.com/search?value-filters=prod~Enterprise+Developer*ft%253AisPublication~true*ft%253AisArticle~false&sort=last_publication&query=Release+Notes)  
+- [Messages Reference Guide](https://docs.rocketsoftware.com/search?value-filters=prod~Enterprise+Developer*ft%253AisPublication~true*ft%253AisArticle~false&sort=last_publication&query=Messages+Reference)  
 
 Visual COBOL Documentation and Release Notes:   
-[Documentation](https://docs.rocketsoftware.com/r/product-families/cobol/visual-cobol)  
-[Release Notes](https://docs.rocketsoftware.com/search?value-filters=prod~Visual+COBOL*ft%253AisPublication~true*ft%253AisArticle~false&sort=last_publication&query=Release+Notes)  
-[Messages Reference Guide](https://docs.rocketsoftware.com/search?value-filters=prod~Visual+COBOL*ft%253AisPublication~true*ft%253AisArticle~false&sort=last_publication&query=Messages+Reference)   
+- [Documentation](https://docs.rocketsoftware.com/r/product-families/cobol/visual-cobol)  
+- [Release Notes](https://docs.rocketsoftware.com/search?value-filters=prod~Visual+COBOL*ft%253AisPublication~true*ft%253AisArticle~false&sort=last_publication&query=Release+Notes)  
+- [Messages Reference Guide](https://docs.rocketsoftware.com/search?value-filters=prod~Visual+COBOL*ft%253AisPublication~true*ft%253AisArticle~false&sort=last_publication&query=Messages+Reference)   
 
 Product Lifecycle:  
-[Product Lifecycle](https://docs.rocketsoftware.com/r/product_lifecycle_v1/en-us/product-lifecycle.html)  
+- [Product Lifecycle](https://docs.rocketsoftware.com/r/product_lifecycle_v1/en-us/product-lifecycle.html)  
