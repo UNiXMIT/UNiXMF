@@ -6,7 +6,7 @@ FOR %%V IN ("Rocket Software" "Micro Focus") DO FOR %%P IN ("Enterprise Develope
 GOTO :END
 
 :SETUP
-IF NOT EXIST "C:\Program Files (x86)\%~1\%~2\" GOTO :END
+IF NOT EXIST "C:\Program Files (x86)\%~1\%~2\" GOTO :EOF
 SET "COBDIR=C:\Program Files (x86)\%~1\%~2"
 
 SET "MFVSIX="
@@ -14,11 +14,30 @@ FOR /F "delims=" %%F IN ('dir /s /b "%COBDIR%\MFVSIXInstall.exe" 2^>nul') DO SET
 
 IF NOT DEFINED MFVSIX (
     ECHO MFVSIXInstall.exe not found in "%COBDIR%"
-    GOTO :END
+    GOTO :EOF
 )
 
-"%MFVSIX%"
-GOTO :END
+ECHO.
+ECHO Starting MFVSIXInstall...
+START "MFVSIXInstall" /WAIT cmd /c ""%MFVSIX%" -q"
+
+SET /A "WAITED=0"
+:WAITSTART
+TASKLIST /FI "IMAGENAME eq VSIXInstaller.exe" 2>nul | FIND /I "VSIXInstaller.exe" >nul && GOTO :WAITEND
+IF %WAITED% GEQ 60 (
+    ECHO VSIXInstaller.exe did not start
+    GOTO :EOF
+)
+TIMEOUT /T 2 /NOBREAK >nul
+SET /A "WAITED+=2"
+GOTO :WAITSTART
+
+:WAITEND
+ECHO Waiting for VSIX installation to complete...
+TIMEOUT /T 5 /NOBREAK >nul
+TASKLIST /FI "IMAGENAME eq VSIXInstaller.exe" 2>nul | FIND /I "VSIXInstaller.exe" >nul && GOTO :WAITEND
+ECHO VSIX installation finished.
+GOTO :EOF
 
 :: Workaround for defect VCVS-1121
 
@@ -82,7 +101,10 @@ IF ERRORLEVEL 1 (
     EXIT /b 1
 )
 ECHO %VSName% configuration update completed successfully.
-ENDLOCAL
+GOTO :EOF
 
 :END
+ECHO.
+ECHO VSFix Completed
 CD /D "%MYDIR%"
+PAUSE

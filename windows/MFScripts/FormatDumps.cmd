@@ -4,7 +4,7 @@ FOR %%V IN ("Rocket Software" "Micro Focus") DO FOR %%P IN ("Enterprise Develope
 GOTO :END
 
 :SETUP
-IF NOT EXIST "C:\Program Files (x86)\%~1\%~2\" GOTO :END
+IF NOT EXIST "C:\Program Files (x86)\%~1\%~2\" GOTO :EOF
 SET "COBDIR=C:\Program Files (x86)\%~1\%~2"
 SET "MFTRACE_ANNOTATIONS=%COBDIR%\etc\mftrace\annotations"
 IF "%~3"=="64" GOTO :SETUP64
