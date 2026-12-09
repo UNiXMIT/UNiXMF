@@ -17,4 +17,4 @@ Visual COBOL Documentation and Release Notes:
 - [Messages Reference Guide](https://docs.rocketsoftware.com/search?value-filters=prod~Visual+COBOL*ft%253AisPublication~true*ft%253AisArticle~false&sort=last_publication&query=Messages+Reference)   
 
 Product Lifecycle:  
-- [Product Lifecycle](https://docs.rocketsoftware.com/r/product_lifecycle_v1/en-us/product-lifecycle.html)  
+- [Release Dates and Support Timelines](https://docs.rocketsoftware.com/r/product_lifecycle_v1/en-us/product-lifecycle.html)  
